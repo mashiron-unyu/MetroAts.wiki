@@ -1,0 +1,27 @@
+# 保安装置端子台関連
+[Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
+
+# インストール案内
+[インストール案内](https://github.com/mashiron-unyu/MetroAts/wiki/インストール案内)
+
+# 各プラグインの機能説明
+## コアプラグイン(MetroAts.dll)
+[コアプラグイン](https://github.com/mashiron-unyu/MetroAts/wiki/コアプラグイン)
+
+## メトロ総合プラグイン機能補足プラグイン(MetroPIAddon.dll)
+[メトロ総合プラグイン機能補足プラグイン](https://github.com/mashiron-unyu/MetroAts/wiki/メトロ総合プラグイン機能補足プラグイン)
+
+## メトロ·東葉保安装置プラグイン(MetroSignal.dll)
+[メトロ·東葉保安装置プラグイン](https://github.com/mashiron-unyu/MetroAts/wiki/メトロ·東葉保安装置プラグイン)
+
+## 東急保安装置プラグイン(TokyuSignal.dll)
+[東急保安装置プラグイン](https://github.com/mashiron-unyu/MetroAts/wiki/東急保安装置プラグイン)
+
+## 東武保安装置プラグイン(TobuSignal.dll)
+[東武保安装置プラグイン](https://github.com/mashiron-unyu/MetroAts/wiki/東武保安装置プラグイン)
+
+## 西武保安装置プラグイン(SeibuSignal.dll)
+[西武保安装置プラグイン](https://github.com/mashiron-unyu/MetroAts/wiki/西武保安装置プラグイン)
+
+## 相鉄·JR保安装置プラグイン(JR_SotetsuSignal.dll)
+[相鉄·JR保安装置プラグイン](https://github.com/mashiron-unyu/MetroAts/wiki/相鉄·JR保安装置プラグイン)
